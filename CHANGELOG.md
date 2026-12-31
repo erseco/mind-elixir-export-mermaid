@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 — 2026-12-31
+
+- Node.js 22 or later is required: Node.js 20 is past its end of life and is no longer tested (#23).
+- No changes in the code of the library. Development dependencies are updated.
+
 ## 1.0.1 — 2026-11-09
 
 - Prepare the first 1.x npm publication by aligning the package and lockfile versions with
